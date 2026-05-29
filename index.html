@@ -1,174 +1,184 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Haruki Labs</title>
-    <meta name="description" content="Haruki Labs — Native apps for Mac and iOS." />
-    <link rel="icon" type="image/svg+xml" href="assets/haruki_mark.svg" />
 
-    <meta property="og:title" content="Haruki Labs" />
-    <meta property="og:description" content="Makers of native Mac and iOS software." />
-    <meta property="og:image" content="https://www.harukilabs.com/assets/haruki_mark.svg" />
-    <meta property="og:url" content="https://www.harukilabs.com" />
-    <meta property="og:type" content="website" />
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haruki Labs — Native Apps for Mac and iOS</title>
+  <meta name="description"
+    content="Haruki Labs builds focused, native software for Mac and iOS. Thoughtfully designed, privacy-first, no bloat." />
+  <link rel="icon" type="image/svg+xml" href="assets/haruki_mark.svg" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+  <meta property="og:title" content="Haruki Labs" />
+  <meta property="og:description" content="Focused native apps for Mac and iOS." />
+  <meta property="og:image" content="https://www.harukilabs.com/assets/haruki_mark.svg" />
+  <meta property="og:url" content="https://www.harukilabs.com" />
+  <meta property="og:type" content="website" />
 
-    <style>
-      :root {
-        --near-black: #1c1c1e;
-        --paper: #f7f4ee;
-        --gold: #c9922a;
-        --muted: #6b6862;
-      }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
 
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html" aria-label="Haruki Labs home">
+        <img src="assets/haruki_mark.svg" alt="" class="nav-mark" />
+        <span class="nav-name">Haruki Labs</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="meridian.html">Meridian</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-      html,
-      body {
-        margin: 0;
-        padding: 0;
-      }
+  <main>
 
-      body {
-        background: var(--paper);
-        color: var(--near-black);
-        font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
-          "Segoe UI", Helvetica, Arial, sans-serif;
-        font-weight: 400;
-        line-height: 1.5;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-      }
-
-      main {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        padding: 48px 24px;
-        text-align: center;
-      }
-
-      .brand {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        margin-bottom: 16px;
-      }
-
-      .logo {
-        width: 44px;
-        height: auto;
-        display: block;
-        flex-shrink: 0;
-      }
-
-      .wordmark {
-        font-weight: 600;
-        font-size: 28px;
-        letter-spacing: 4px;
-        text-transform: uppercase;
-        margin: 0;
-      }
-
-      .tagline {
-        font-weight: 400;
-        font-size: 17px;
-        color: var(--muted);
-        margin: 0 0 40px;
-        max-width: 32ch;
-      }
-
-      .contact {
-        font-weight: 500;
-        font-size: 15px;
-        color: var(--near-black);
-        text-decoration: none;
-        border-bottom: 1px solid var(--gold);
-        padding-bottom: 2px;
-        transition: color 0.15s ease;
-      }
-
-      .contact:hover {
-        color: var(--gold);
-      }
-
-      footer {
-        padding: 24px;
-        font-size: 13px;
-        color: var(--muted);
-        text-align: center;
-      }
-
-      .footer-sep {
-        margin: 0 8px;
-        color: var(--muted);
-        opacity: 0.6;
-      }
-
-      .footer-link {
-        color: var(--muted);
-        text-decoration: none;
-        border-bottom: 1px solid transparent;
-        padding-bottom: 1px;
-        transition: color 0.15s ease, border-color 0.15s ease;
-      }
-
-      .footer-link:hover {
-        color: var(--gold);
-        border-color: var(--gold);
-      }
-
-      @media (min-width: 640px) {
-        .brand {
-          gap: 16px;
-          margin-bottom: 20px;
-        }
-
-        .logo {
-          width: 52px;
-        }
-
-        .wordmark {
-          font-size: 32px;
-        }
-
-        .tagline {
-          font-size: 18px;
-        }
-      }
-    </style>
-  </head>
-
-  <body>
-    <main>
-      <div class="brand">
-        <img src="assets/haruki_mark.svg" alt="Haruki Labs mark" class="logo" />
-        <h1 class="wordmark">Haruki Labs</h1>
+    <!-- Hero -->
+    <section class="hero">
+      <img src="assets/haruki_mark.svg" alt="Haruki Labs" style="width:64px;margin:0 auto 28px;" />
+      <span class="eyebrow">Haruki Labs</span>
+      <h1 class="section-title">Progress by design.</h1>
+      <p class="section-lead">
+        We build focused, native software for Mac and iOS.
+      </p>
+      <div class="btn-row center">
+        <a href="meridian.html" class="btn btn-dark">View Meridian</a>
+        <a href="about.html" class="btn btn-outline">About the studio</a>
       </div>
-      <p class="tagline">Progress by design. Native apps for Mac and iOS.</p>
-      <a class="contact" href="mailto:hello@harukilabs.com">hello@harukilabs.com</a>
-    </main>
+    </section>
 
-    <footer>
-      <span>&copy; 2026 Haruki Labs LLC</span>
-      <span class="footer-sep">|</span>
-      <a class="footer-link" href="privacy.html">Privacy</a>
-    </footer>
-  </body>
+    <hr class="rule" />
+
+    <!-- Apps -->
+    <section class="section">
+      <div class="wrap">
+        <span class="eyebrow">Our software</span>
+        <h2 class="section-title">The catalog.</h2>
+        <p class="section-lead">
+          Three focused apps. Each one does exactly what it says, on the platforms where it matters most.
+        </p>
+
+        <div class="catalog-grid">
+          <a href="meridian.html" class="catalog-card featured">
+            <span class="chip chip-gold">In development</span>
+            <div class="catalog-name">Meridian</div>
+            <p class="catalog-desc">
+              A SMART goal tracker with a hard limit of five active goals.
+              The constraint is a feature — it forces prioritisation and
+              deliberate commitment.
+            </p>
+            <div class="catalog-meta">
+              Mac &amp; iOS &nbsp;·&nbsp; Coming July 2026
+            </div>
+          </a>
+
+          <div class="catalog-card">
+            <span class="chip chip-muted">Coming Q4 2026</span>
+            <div class="catalog-name">Lumen</div>
+            <p class="catalog-desc">
+              Spaced-repetition flashcards built for long-term retention.
+              Study anything you want to actually remember, at the pace
+              science recommends.
+            </p>
+            <div class="catalog-meta">
+              Mac &amp; iOS &nbsp;·&nbsp; Late 2026
+            </div>
+          </div>
+
+          <div class="catalog-card">
+            <span class="chip chip-muted">Coming 2027</span>
+            <div class="catalog-name">Commonplace</div>
+            <p class="catalog-desc">
+              A digital commonplace book for writers, thinkers, and
+              readers. Capture ideas, quotations, and observations.
+              Yours, permanently.
+            </p>
+            <div class="catalog-meta">
+              Mac &amp; iOS &nbsp;·&nbsp; New Year 2027
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- Philosophy -->
+    <section class="section alt">
+      <div class="wrap">
+        <div style="max-width:640px;">
+          <span class="eyebrow">Our approach</span>
+          <h2 class="section-title">Focused software.</h2>
+          <p class="section-lead" style="margin-bottom:20px;">
+            Every app we build does one thing exceptionally well. Features are deliberate.
+            Constraints are considered. We don't add a capability unless removing it would
+            make the app genuinely worse.
+          </p>
+          <p style="font-size:17px;color:var(--muted);line-height:1.7;margin:0 0 20px;">
+            Our apps are native — built with SwiftUI for Mac and iOS, using the system
+            frameworks Apple provides. They're fast, they respect your privacy, and they
+            feel at home on the platform you already use.
+          </p>
+          <p style="font-size:17px;color:var(--muted);line-height:1.7;margin:0 0 36px;">
+            Haruki Labs is based in North Carolina — tools worth paying for,
+            built to last on Apple's platforms.
+          </p>
+          <div class="btn-row">
+            <a href="about.html" class="btn btn-outline">More about us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- Meridian spotlight -->
+    <section class="section">
+      <div class="wrap">
+        <span class="eyebrow">Now in development</span>
+        <h2 class="section-title">Meet Meridian.</h2>
+        <p class="section-lead" style="margin-bottom:40px;">
+          A SMART goal tracker for the Mac and iPhone. Five active goals, no exceptions.
+          Weekly reviews built in. Your data stays on your device.
+        </p>
+
+        <div class="platform-badges" style="margin-bottom:40px;">
+          <span class="plat-badge">macOS 14+</span>
+          <span class="plat-badge">iOS 17+</span>
+          <span class="plat-badge">iCloud Sync</span>
+          <span class="plat-badge">No account required</span>
+        </div>
+
+        <div class="btn-row">
+          <a href="meridian.html" class="btn btn-dark">Learn more</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="index.html">
+        <img src="assets/haruki_mark.svg" alt="" class="footer-mark" />
+        <span>&copy; 2026 Haruki Labs LLC</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="meridian.html">Meridian</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
 </html>

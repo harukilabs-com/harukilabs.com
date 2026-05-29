@@ -15,421 +15,253 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-
-    <style>
-      :root {
-        --near-black: #1c1c1e;
-        --paper: #f7f4ee;
-        --gold: #c9922a;
-        --muted: #6b6862;
-        --rule: rgba(28, 28, 30, 0.08);
-      }
-
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
-
-      html,
-      body {
-        margin: 0;
-        padding: 0;
-      }
-
-      body {
-        background: var(--paper);
-        color: var(--near-black);
-        font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
-          "Segoe UI", Helvetica, Arial, sans-serif;
-        font-weight: 400;
-        line-height: 1.5;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-      }
-
-      .site-header {
-        padding: 24px;
-        display: flex;
-        justify-content: center;
-        border-bottom: 1px solid var(--rule);
-      }
-
-      .brand-link {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        text-decoration: none;
-        color: var(--near-black);
-      }
-
-      .brand-link .logo {
-        width: 32px;
-        height: auto;
-        display: block;
-        flex-shrink: 0;
-      }
-
-      .brand-link .wordmark {
-        font-weight: 600;
-        font-size: 17px;
-        letter-spacing: 3px;
-        text-transform: uppercase;
-        margin: 0;
-      }
-
-      main {
-        flex: 1;
-        max-width: 680px;
-        width: 100%;
-        margin: 0 auto;
-        padding: 56px 24px 64px;
-      }
-
-      h1 {
-        font-weight: 600;
-        font-size: 32px;
-        letter-spacing: -0.4px;
-        margin: 0 0 8px;
-      }
-
-      .effective {
-        font-size: 14px;
-        color: var(--muted);
-        margin: 0 0 40px;
-      }
-
-      h2 {
-        font-weight: 600;
-        font-size: 20px;
-        letter-spacing: -0.2px;
-        margin: 40px 0 12px;
-      }
-
-      h3 {
-        font-weight: 600;
-        font-size: 16px;
-        margin: 24px 0 8px;
-      }
-
-      p,
-      li {
-        font-size: 16px;
-        line-height: 1.65;
-      }
-
-      p {
-        margin: 0 0 16px;
-      }
-
-      ul {
-        padding-left: 20px;
-        margin: 0 0 16px;
-      }
-
-      li {
-        margin-bottom: 8px;
-      }
-
-      a {
-        color: var(--near-black);
-        text-decoration: none;
-        border-bottom: 1px solid var(--gold);
-        padding-bottom: 1px;
-        transition: color 0.15s ease;
-      }
-
-      a:hover {
-        color: var(--gold);
-      }
-
-      table {
-        border-collapse: collapse;
-        width: 100%;
-        margin: 8px 0 24px;
-        font-size: 14px;
-      }
-
-      th,
-      td {
-        text-align: left;
-        vertical-align: top;
-        padding: 10px 12px;
-        border-bottom: 1px solid var(--rule);
-      }
-
-      th {
-        font-weight: 600;
-      }
-
-      footer {
-        padding: 24px;
-        font-size: 13px;
-        color: var(--muted);
-        text-align: center;
-        border-top: 1px solid var(--rule);
-      }
-
-      .footer-sep {
-        margin: 0 8px;
-        color: var(--muted);
-        opacity: 0.6;
-      }
-
-      .footer-link {
-        color: var(--muted);
-        text-decoration: none;
-        border-bottom: 1px solid transparent;
-        padding-bottom: 1px;
-        transition: color 0.15s ease, border-color 0.15s ease;
-      }
-
-      .footer-link:hover {
-        color: var(--gold);
-        border-color: var(--gold);
-      }
-
-      @media (min-width: 640px) {
-        .brand-link .logo {
-          width: 36px;
-        }
-
-        .brand-link .wordmark {
-          font-size: 18px;
-        }
-
-        h1 {
-          font-size: 36px;
-        }
-
-        h2 {
-          font-size: 22px;
-        }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/style.css" />
   </head>
 
   <body>
-    <header class="site-header">
-      <a class="brand-link" href="index.html" aria-label="Haruki Labs home">
-        <img src="assets/haruki_mark.svg" alt="" class="logo" />
-        <span class="wordmark">Haruki Labs</span>
-      </a>
-    </header>
+    <nav class="nav">
+      <div class="nav-inner">
+        <a class="nav-brand" href="index.html" aria-label="Haruki Labs home">
+          <img src="assets/haruki_mark.svg" alt="" class="nav-mark" />
+          <span class="nav-name">Haruki Labs</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="meridian.html">Meridian</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
 
     <main>
-      <h1>Privacy Policy</h1>
-      <p class="effective">Effective April 30, 2026</p>
+      <div class="prose-wrap">
+        <h1>Privacy Policy</h1>
+        <p class="prose-sub">Effective April 30, 2026</p>
 
-      <p>
-        Haruki Labs LLC ("Haruki Labs," "we," "us," or "our") respects your
-        privacy. This policy explains what information we handle when you visit
-        <strong>harukilabs.com</strong> (the "Website") or use our applications
-        (the "Apps"), and what rights you have over that information. We are
-        based in North Carolina, United States.
-      </p>
+        <p>
+          Haruki Labs LLC ("Haruki Labs," "we," "us," or "our") respects your
+          privacy. This policy explains what information we handle when you visit
+          <strong>harukilabs.com</strong> (the "Website") or use our applications
+          (the "Apps"), and what rights you have over that information. We are
+          based in North Carolina, United States.
+        </p>
 
-      <h2>Information we collect</h2>
+        <h2>Information we collect</h2>
 
-      <h3>Website</h3>
-      <p>
-        We use a privacy-focused analytics service to understand how the
-        Website is used. The service does not use cookies, does not collect
-        personal data, and does not track you across websites or devices. We
-        see only aggregate, anonymized statistics — page views, referrers,
-        country (derived from IP address but not stored), and broad device
-        type. IP addresses are processed in memory to generate an anonymous
-        session identifier and are then discarded.
-      </p>
-      <p>
-        The Website does not use cookies or local storage for tracking. We do
-        not run advertising, retargeting, or third-party trackers.
-      </p>
+        <h3>Website</h3>
+        <p>
+          We use a privacy-focused analytics service to understand how the
+          Website is used. The service does not use cookies, does not collect
+          personal data, and does not track you across websites or devices. We
+          see only aggregate, anonymized statistics — page views, referrers,
+          country (derived from IP address but not stored), and broad device
+          type. IP addresses are processed in memory to generate an anonymous
+          session identifier and are then discarded.
+        </p>
+        <p>
+          The Website does not use cookies or local storage for tracking. We do
+          not run advertising, retargeting, or third-party trackers.
+        </p>
 
-      <h3>Apps</h3>
-      <p>Our Apps are designed to keep your data on your device:</p>
-      <ul>
-        <li>
-          <strong>Local storage.</strong> Your content is stored on your device
-          using Apple's SwiftData framework.
-        </li>
-        <li>
-          <strong>iCloud sync (optional).</strong> If you enable it, your data
-          syncs across your devices through Apple's iCloud and CloudKit. Apple
-          holds this data in your private iCloud account; we cannot access it.
-          Apple's privacy practices apply
-          (<a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a>).
-        </li>
-        <li>
-          <strong>No accounts.</strong> Our Apps do not require you to create an
-          account with Haruki Labs.
-        </li>
-        <li>
-          <strong>No third-party analytics or telemetry.</strong> Our Apps
-          include no third-party analytics, telemetry, or crash-reporting SDKs.
-        </li>
-        <li>
-          <strong>Apple crash reports.</strong> When you have opted in to share
-          diagnostics with app developers in your device's privacy settings,
-          Apple may provide us with anonymized crash reports through App Store
-          Connect. These reports do not identify you.
-        </li>
-        <li>
-          <strong>No advertising.</strong> Our Apps contain no advertising and
-          no third-party advertising SDKs.
-        </li>
-      </ul>
+        <h3>Apps</h3>
+        <p>Our Apps are designed to keep your data on your device:</p>
+        <ul>
+          <li>
+            <strong>Local storage.</strong> Your content is stored on your device
+            using Apple's SwiftData framework.
+          </li>
+          <li>
+            <strong>iCloud sync (optional).</strong> If you enable it, your data
+            syncs across your devices through Apple's iCloud and CloudKit. Apple
+            holds this data in your private iCloud account; we cannot access it.
+            Apple's privacy practices apply
+            (<a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a>).
+          </li>
+          <li>
+            <strong>No accounts.</strong> Our Apps do not require you to create an
+            account with Haruki Labs.
+          </li>
+          <li>
+            <strong>No third-party analytics or telemetry.</strong> Our Apps
+            include no third-party analytics, telemetry, or crash-reporting SDKs.
+          </li>
+          <li>
+            <strong>Apple crash reports.</strong> When you have opted in to share
+            diagnostics with app developers in your device's privacy settings,
+            Apple may provide us with anonymized crash reports through App Store
+            Connect. These reports do not identify you.
+          </li>
+          <li>
+            <strong>No advertising.</strong> Our Apps contain no advertising and
+            no third-party advertising SDKs.
+          </li>
+        </ul>
 
-      <h3>AI features</h3>
-      <p>
-        Some Apps may include optional features that use Anthropic's Claude AI service to
-        provide enhanced functionality. When you invoke such a feature, the
-        content you submit (for example, text you ask the App to analyze) is
-        sent to Anthropic for processing, and a response is
-        returned to your device. Per Anthropic's API policies, content sent
-        through the API is not used to train their models. We do not
-        retain copies of the content you submit through these features. See
-        Anthropic's privacy policy at
-        <a href="https://www.anthropic.com/legal/privacy" rel="noopener">anthropic.com/legal/privacy</a>.
-      </p>
+        <h3>AI features</h3>
+        <p>
+          Some Apps may include optional features that use Anthropic's Claude AI
+          service to provide enhanced functionality. When you invoke such a
+          feature, the content you submit (for example, text you ask the App to
+          analyze) is sent to Anthropic for processing, and a response is
+          returned to your device. Per Anthropic's API policies, content sent
+          through the API is not used to train their models. We do not retain
+          copies of the content you submit through these features. See
+          Anthropic's privacy policy at
+          <a href="https://www.anthropic.com/legal/privacy" rel="noopener">anthropic.com/legal/privacy</a>.
+        </p>
 
-      <h2>How we use information</h2>
-      <p>We use the limited information described above only to:</p>
-      <ul>
-        <li>Operate and improve the Website and Apps</li>
-        <li>Respond to your support and feedback inquiries</li>
-        <li>Comply with legal obligations</li>
-      </ul>
-      <p>We do not sell or rent personal information.</p>
+        <h2>How we use information</h2>
+        <p>We use the limited information described above only to:</p>
+        <ul>
+          <li>Operate and improve the Website and Apps</li>
+          <li>Respond to your support and feedback inquiries</li>
+          <li>Comply with legal obligations</li>
+        </ul>
+        <p>We do not sell or rent personal information.</p>
 
-      <h2>Third parties</h2>
-      <p>We rely on a small number of third-party services:</p>
-      <table>
-        <thead>
-          <tr>
-            <th>Service</th>
-            <th>Purpose</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Apple (iCloud, CloudKit, App Store)</td>
-            <td>App distribution and optional iCloud sync</td>
-          </tr>
-          <tr>
-            <td>Anthropic (Claude API)</td>
-            <td>AI features in some Apps</td>
-          </tr>
-          <tr>
-            <td>Plausible analytics (self-hosted)</td>
-            <td>Anonymous website analytics</td>
-          </tr>
-          <tr>
-            <td>AWS</td>
-            <td>Website hosting</td>
-          </tr>
-        </tbody>
-      </table>
+        <h2>Third parties</h2>
+        <p>We rely on a small number of third-party services:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Apple (iCloud, CloudKit, App Store)</td>
+              <td>App distribution and optional iCloud sync</td>
+            </tr>
+            <tr>
+              <td>Anthropic (Claude API)</td>
+              <td>AI features in some Apps</td>
+            </tr>
+            <tr>
+              <td>Plausible analytics (self-hosted)</td>
+              <td>Anonymous website analytics</td>
+            </tr>
+            <tr>
+              <td>AWS</td>
+              <td>Website hosting</td>
+            </tr>
+          </tbody>
+        </table>
 
-      <h2>Children's privacy</h2>
-      <p>
-        Our Website and Apps are not directed to children under 13 (or under 16
-        in the European Economic Area and the United Kingdom). We do not
-        knowingly collect personal information from children. If you believe a
-        child has provided us with personal information, please contact us at
-        <a href="mailto:privacy@harukilabs.com">privacy@harukilabs.com</a> and
-        we will delete it.
-      </p>
+        <h2>Children's privacy</h2>
+        <p>
+          Our Website and Apps are not directed to children under 13 (or under 16
+          in the European Economic Area and the United Kingdom). We do not
+          knowingly collect personal information from children. If you believe a
+          child has provided us with personal information, please contact us at
+          <a class="priv-email" href="#">[privacy email]</a> and
+          we will delete it.
+        </p>
 
-      <h2>Your rights</h2>
+        <h2>Your rights</h2>
 
-      <h3>European Economic Area and United Kingdom (GDPR / UK GDPR)</h3>
-      <p>If you are in the EEA or the UK, you have the right to:</p>
-      <ul>
-        <li>Access the personal data we hold about you</li>
-        <li>Request correction or deletion of your personal data</li>
-        <li>Object to or restrict our processing</li>
-        <li>Request data portability</li>
-        <li>Lodge a complaint with your national data protection authority</li>
-      </ul>
-      <p>
-        Because the Website does not collect personal data, and the Apps do not
-        transmit personal data to us, in most cases we hold no personal
-        information about you. Where we do (for example, support email you have
-        sent us), you can exercise these rights by contacting
-        <a href="mailto:privacy@harukilabs.com">privacy@harukilabs.com</a>. Our
-        legal basis for the limited processing we perform is our legitimate
-        interest in operating and improving our products, and your consent
-        where applicable.
-      </p>
+        <h3>European Economic Area and United Kingdom (GDPR / UK GDPR)</h3>
+        <p>If you are in the EEA or the UK, you have the right to:</p>
+        <ul>
+          <li>Access the personal data we hold about you</li>
+          <li>Request correction or deletion of your personal data</li>
+          <li>Object to or restrict our processing</li>
+          <li>Request data portability</li>
+          <li>Lodge a complaint with your national data protection authority</li>
+        </ul>
+        <p>
+          Because the Website does not collect personal data, and the Apps do not
+          transmit personal data to us, in most cases we hold no personal
+          information about you. Where we do (for example, support email you have
+          sent us), you can exercise these rights by contacting
+          <a class="priv-email" href="#">[privacy email]</a>. Our
+          legal basis for the limited processing we perform is our legitimate
+          interest in operating and improving our products, and your consent
+          where applicable.
+        </p>
 
-      <h3>California (CCPA / CPRA)</h3>
-      <p>California residents have the right to:</p>
-      <ul>
-        <li>Know what personal information we collect</li>
-        <li>Request deletion of personal information</li>
-        <li>
-          Opt out of the sale or sharing of personal information — we do not
-          sell or share personal information
-        </li>
-        <li>Non-discrimination for exercising these rights</li>
-      </ul>
-      <p>
-        To exercise these rights, contact
-        <a href="mailto:privacy@harukilabs.com">privacy@harukilabs.com</a>.
-      </p>
+        <h3>California (CCPA / CPRA)</h3>
+        <p>California residents have the right to:</p>
+        <ul>
+          <li>Know what personal information we collect</li>
+          <li>Request deletion of personal information</li>
+          <li>
+            Opt out of the sale or sharing of personal information — we do not
+            sell or share personal information
+          </li>
+          <li>Non-discrimination for exercising these rights</li>
+        </ul>
+        <p>
+          To exercise these rights, contact
+          <a class="priv-email" href="#">[privacy email]</a>.
+        </p>
 
-      <h2>Data retention</h2>
-      <p>
-        We retain personal information only as long as necessary for the
-        purposes described in this policy or as required by law. Support
-        correspondence is retained as long as needed to assist you and meet our
-        legal obligations, and is deleted thereafter.
-      </p>
+        <h2>Data retention</h2>
+        <p>
+          We retain personal information only as long as necessary for the
+          purposes described in this policy or as required by law. Support
+          correspondence is retained as long as needed to assist you and meet our
+          legal obligations, and is deleted thereafter.
+        </p>
 
-      <h2>International data transfers</h2>
-      <p>
-        Haruki Labs is based in the United States. If you access the Website or
-        Apps from outside the United States, you understand that information
-        may be processed in the United States and other countries in which our
-        service providers operate. Where required, we rely on appropriate
-        safeguards (such as standard contractual clauses) for international
-        transfers.
-      </p>
+        <h2>International data transfers</h2>
+        <p>
+          Haruki Labs is based in the United States. If you access the Website or
+          Apps from outside the United States, you understand that information
+          may be processed in the United States and other countries in which our
+          service providers operate. Where required, we rely on appropriate
+          safeguards (such as standard contractual clauses) for international
+          transfers.
+        </p>
 
-      <h2>Security</h2>
-      <p>
-        We use reasonable technical and organizational measures to protect any
-        personal information we handle. No system is perfectly secure, however,
-        and we cannot guarantee absolute security.
-      </p>
+        <h2>Security</h2>
+        <p>
+          We use reasonable technical and organizational measures to protect any
+          personal information we handle. No system is perfectly secure, however,
+          and we cannot guarantee absolute security.
+        </p>
 
-      <h2>Changes to this policy</h2>
-      <p>
-        We may update this policy from time to time. Posting an updated policy
-        on this page, with a revised effective date above, constitutes notice
-        of the change. Your continued use of the Website or Apps after the
-        effective date of an update means you accept the revised policy.
-      </p>
+        <h2>Changes to this policy</h2>
+        <p>
+          We may update this policy from time to time. Posting an updated policy
+          on this page, with a revised effective date above, constitutes notice
+          of the change. Your continued use of the Website or Apps after the
+          effective date of an update means you accept the revised policy.
+        </p>
 
-      <h2>Contact</h2>
-      <p>
-        For privacy questions or to exercise your rights, email
-        <a href="mailto:privacy@harukilabs.com">privacy@harukilabs.com</a>.
-      </p>
+        <h2>Contact</h2>
+        <p>
+          For privacy questions or to exercise your rights, email
+          <a class="priv-email" href="#">[privacy email]</a>.
+        </p>
+      </div>
     </main>
 
-    <footer>
-      <span>&copy; 2026 Haruki Labs LLC</span>
-      <span class="footer-sep">|</span>
-      <a class="footer-link" href="privacy.html">Privacy</a>
+    <footer class="footer">
+      <div class="footer-inner">
+        <a class="footer-brand" href="index.html">
+          <img src="assets/haruki_mark.svg" alt="" class="footer-mark" />
+          <span>&copy; 2026 Haruki Labs LLC</span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="meridian.html">Meridian</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
     </footer>
+  <script>
+    (function () {
+      var e = atob('cHJpdmFjeUBoYXJ1a2lsYWJzLmNvbQ=='); // privacy@harukilabs.com
+      document.querySelectorAll('.priv-email').forEach(function (el) {
+        el.href = 'mailto:' + e;
+        el.textContent = e;
+      });
+    })();
+  </script>
   </body>
 </html>

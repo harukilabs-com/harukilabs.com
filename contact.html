@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Haruki Labs</title>
+  <meta name="description" content="Get in touch with Haruki Labs. Expect a real reply." />
+  <link rel="icon" type="image/svg+xml" href="assets/haruki_mark.svg" />
+
+  <meta property="og:title" content="Contact — Haruki Labs" />
+  <meta property="og:description" content="Get in touch with Haruki Labs." />
+  <meta property="og:image" content="https://www.harukilabs.com/assets/haruki_mark.svg" />
+  <meta property="og:url" content="https://www.harukilabs.com/contact.html" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html" aria-label="Haruki Labs home">
+        <img src="assets/haruki_mark.svg" alt="" class="nav-mark" />
+        <span class="nav-name">Haruki Labs</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="meridian.html">Meridian</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <div class="contact-wrap">
+          <span class="eyebrow">Get in touch</span>
+          <h1 class="contact-title">Say hello.</h1>
+          <p class="contact-body">
+            We aim to respond within one business day.
+          </p>
+          <!-- Email is assembled by script to avoid scraper harvesting -->
+          <a id="contact-link" class="contact-email" href="#">&nbsp;</a>
+
+          <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border);">
+            <p style="font-size:15px;color:var(--muted);margin:0 0 8px;">
+              <strong style="color:var(--near-black);">Support questions</strong> about
+              Meridian or another app? See the
+              <a href="support.html"
+                style="color:var(--near-black);border-bottom:1px solid var(--gold);text-decoration:none;padding-bottom:1px;">support
+                page</a>
+              first — you may find your answer there.
+            </p>
+            <p style="font-size:15px;color:var(--muted);margin:0;">
+              <strong style="color:var(--near-black);">Privacy requests</strong> can be
+              sent to
+              <a id="privacy-link" href="#"
+                style="color:var(--near-black);border-bottom:1px solid var(--gold);text-decoration:none;padding-bottom:1px;">&nbsp;</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="index.html">
+        <img src="assets/haruki_mark.svg" alt="" class="footer-mark" />
+        <span>&copy; 2026 Haruki Labs LLC</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="meridian.html">Meridian</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var main = atob('aGVsbG9AaGFydWtpbGFicy5jb20=');
+      var privacy = atob('cHJpdmFjeUBoYXJ1a2lsYWJzLmNvbQ==');
+
+      var cl = document.getElementById('contact-link');
+      cl.href = 'mailto:' + main;
+      cl.textContent = main;
+
+      var pl = document.getElementById('privacy-link');
+      pl.href = 'mailto:' + privacy;
+      pl.textContent = privacy;
+    })();
+  </script>
+</body>
+
+</html>
