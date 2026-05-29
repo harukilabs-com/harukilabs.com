@@ -2,8 +2,9 @@
 :root {
   --near-black: #1c1c1e;
   --paper: #f7f4ee;
-  --gold: #c9922a;
-  --muted: #6b6862;
+  --gold: #c9922a;        /* decorative only — borders, bars, underlines */
+  --gold-text: #7a5715;   /* text on light bg — 5.6:1 on --paper, WCAG AA */
+  --muted: #5e5a56;       /* body text on light bg — 6.3:1 on --paper, WCAG AA */
   --border: rgba(28, 28, 30, 0.1);
   --nav-h: 62px;
 }
@@ -177,9 +178,21 @@ main { flex: 1; }
 .btn-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 .btn-row.center { justify-content: center; }
 
+/* ── Focus styles (keyboard navigation) ────────────────── */
+:focus-visible {
+  outline: 2px solid var(--near-black);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.btn:focus-visible { outline-offset: 4px; }
+
+.catalog-card:focus-visible,
+.nav-brand:focus-visible { border-radius: 6px; }
+
 /* ── Section & hero ────────────────────────────────────── */
 .section { padding: 96px 28px; }
-.section.alt { background: rgba(28, 28, 30, 0.03); }
+.section.alt { background: #edeae3; }
 
 .hero { padding: 88px 28px 72px; text-align: center; }
 
@@ -188,7 +201,7 @@ main { flex: 1; }
   font-weight: 700;
   letter-spacing: 3px;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-text);
   display: block;
   margin-bottom: 16px;
 }
@@ -276,7 +289,7 @@ main { flex: 1; }
   margin-bottom: 20px;
 }
 
-.chip-gold { background: rgba(201, 146, 42, 0.15); color: #8a5f10; }
+.chip-gold { background: rgba(201, 146, 42, 0.15); color: var(--gold-text); }
 .chip-muted { background: rgba(107, 104, 98, 0.1); color: var(--muted); }
 
 .catalog-name { font-size: 22px; font-weight: 700; margin: 0 0 6px; }
@@ -309,9 +322,11 @@ main { flex: 1; }
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-text);
   margin: 0 0 14px;
 }
+
+.pricing-card.featured .pricing-tier { color: var(--gold); }
 
 .pricing-price {
   font-size: 44px;
@@ -348,8 +363,10 @@ main { flex: 1; }
   content: '–';
   position: absolute;
   left: 0;
-  color: var(--gold);
+  color: var(--gold-text);
 }
+
+.pricing-card.featured .pricing-feats li::before { color: var(--gold); }
 
 /* ── Platform badges ───────────────────────────────────── */
 .platform-badges {
@@ -823,7 +840,7 @@ main { flex: 1; }
   padding-bottom: 1px;
 }
 
-.prose-wrap a:hover { color: var(--gold); }
+.prose-wrap a:hover { color: var(--gold-text); }
 
 .prose-wrap table {
   border-collapse: collapse;
@@ -917,7 +934,7 @@ main { flex: 1; }
   transition: color 0.15s;
 }
 
-.contact-email:hover { color: var(--gold); }
+.contact-email:hover { color: var(--gold-text); }
 
 /* ── Divider ───────────────────────────────────────────── */
 hr.rule { border: none; border-top: 1px solid var(--border); margin: 0; }
