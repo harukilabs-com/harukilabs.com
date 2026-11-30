@@ -5,17 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy Policy — Haruki Labs</title>
     <meta name="description" content="Privacy policy for Haruki Labs and its applications." />
-    <link rel="icon" type="image/svg+xml" href="assets/haruki_mark.svg" />
 
     <meta property="og:title" content="Privacy Policy — Haruki Labs" />
     <meta property="og:description" content="Privacy policy for Haruki Labs and its applications." />
-    <meta property="og:image" content="https://www.harukilabs.com/assets/haruki_mark.svg" />
     <meta property="og:url" content="https://www.harukilabs.com/privacy.html" />
     <meta property="og:type" content="website" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="assets/style.css" />
   </head>
 
@@ -23,12 +21,11 @@
     <nav class="nav">
       <div class="nav-inner">
         <a class="nav-brand" href="index.html" aria-label="Haruki Labs home">
-          <img src="assets/haruki_mark.svg" alt="" class="nav-mark" />
           <span class="nav-name">Haruki Labs</span>
         </a>
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
-          <li><a href="meridian.html">Meridian</a></li>
+          <li><a href="volti.html">Volti</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -38,7 +35,7 @@
     <main>
       <div class="prose-wrap">
         <h1>Privacy Policy</h1>
-        <p class="prose-sub">Effective April 30, 2026</p>
+        <p class="prose-sub">Effective November 30, 2026</p>
 
         <p>
           Haruki Labs LLC ("Haruki Labs," "we," "us," or "our") respects your
@@ -66,11 +63,14 @@
         </p>
 
         <h3>Apps</h3>
-        <p>Our Apps are designed to keep your data on your device:</p>
+        <p>
+          Our Apps do not collect information about you. They are designed to keep
+          your data on your device:
+        </p>
         <ul>
           <li>
-            <strong>Local storage.</strong> Your content is stored on your device
-            using Apple's SwiftData framework.
+            <strong>Local storage.</strong> Your content, such as your practice
+            history, is stored on your device using Apple's SwiftData framework.
           </li>
           <li>
             <strong>iCloud sync (optional).</strong> If you enable it, your data
@@ -80,8 +80,19 @@
             (<a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a>).
           </li>
           <li>
+            <strong>Microphone.</strong> When you ask an App to check your playing
+            (for example, Volti's Check Playing or its tuner), it analyzes the
+            microphone's sound on your device, while you play, to check pitch and
+            timing. The sound is never recorded, stored, or sent anywhere. You can
+            turn microphone access off at any time in your device's settings.
+          </li>
+          <li>
             <strong>No accounts.</strong> Our Apps do not require you to create an
             account with Haruki Labs.
+          </li>
+          <li>
+            <strong>Purchases.</strong> In-app purchases are handled by Apple. We
+            receive no personal information about them.
           </li>
           <li>
             <strong>No third-party analytics or telemetry.</strong> Our Apps
@@ -98,19 +109,6 @@
             no third-party advertising SDKs.
           </li>
         </ul>
-
-        <h3>AI features</h3>
-        <p>
-          Some Apps may include optional features that use Anthropic's Claude AI
-          service to provide enhanced functionality. When you invoke such a
-          feature, the content you submit (for example, text you ask the App to
-          analyze) is sent to Anthropic for processing, and a response is
-          returned to your device. Per Anthropic's API policies, content sent
-          through the API is not used to train their models. We do not retain
-          copies of the content you submit through these features. See
-          Anthropic's privacy policy at
-          <a href="https://www.anthropic.com/legal/privacy" rel="noopener">anthropic.com/legal/privacy</a>.
-        </p>
 
         <h2>How we use information</h2>
         <p>We use the limited information described above only to:</p>
@@ -133,11 +131,7 @@
           <tbody>
             <tr>
               <td>Apple (iCloud, CloudKit, App Store)</td>
-              <td>App distribution and optional iCloud sync</td>
-            </tr>
-            <tr>
-              <td>Anthropic (Claude API)</td>
-              <td>AI features in some Apps</td>
+              <td>App distribution, purchases, and optional iCloud sync</td>
             </tr>
             <tr>
               <td>Plausible analytics (self-hosted)</td>
@@ -245,7 +239,7 @@
           <span>&copy; 2026 Haruki Labs LLC</span>
         </a>
         <ul class="footer-links">
-          <li><a href="meridian.html">Meridian</a></li>
+          <li><a href="volti.html">Volti</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="support.html">Support</a></li>
           <li><a href="privacy.html">Privacy</a></li>
