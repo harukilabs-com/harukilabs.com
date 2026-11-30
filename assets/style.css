@@ -64,7 +64,7 @@ main { flex: 1; }
 }
 
 .nav-name {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 18px;
   letter-spacing: 3.5px;
   text-transform: uppercase;
@@ -439,6 +439,51 @@ main { flex: 1; }
 
 .spotlight-shot { max-width: 380px; justify-self: center; }
 
+/* ── The path (stages) ─────────────────────────────────── */
+.stage-list {
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  padding: 28px 32px;
+}
+
+.stage + .stage { border-top: 1px solid var(--border); }
+
+.stage-head { display: flex; flex-direction: column; gap: 2px; }
+
+.stage-num {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}
+
+.stage-name { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.stage-grade { font-size: 14px; color: var(--muted); }
+
+.stage-body {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 6px 16px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.stage-body dt { font-weight: 600; color: var(--near-black); }
+.stage-body dd { margin: 0; color: var(--muted); }
+
 /* ── Two columns of text ───────────────────────────────── */
 .two-col {
   display: grid;
@@ -628,6 +673,7 @@ hr.rule { border: none; border-top: 1px solid var(--border); margin: 0; }
   .section { padding: 64px 20px; }
   .pricing-row { grid-template-columns: 1fr; max-width: 380px; }
   .two-col, .spotlight { grid-template-columns: 1fr; }
+  .stage { grid-template-columns: 1fr; gap: 14px; padding: 24px 20px; }
   .spotlight-shot { max-width: 320px; }
 }
 
@@ -641,4 +687,6 @@ hr.rule { border: none; border-top: 1px solid var(--border); margin: 0; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
   .shot-hero { padding: 0 20px; }
   .device { border-width: 6px; border-radius: 20px; }
+  .stage-body { grid-template-columns: 1fr; gap: 0; }
+  .stage-body dd { margin-bottom: 10px; }
 }
