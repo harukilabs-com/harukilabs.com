@@ -1,41 +1,36 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Privacy Policy — Haruki Labs</title>
-    <meta name="description" content="Privacy policy for Haruki Labs and its applications." />
-
-    <meta property="og:title" content="Privacy Policy — Haruki Labs" />
-    <meta property="og:description" content="Privacy policy for Haruki Labs and its applications." />
-    <meta property="og:url" content="https://www.harukilabs.com/privacy.html" />
-    <meta property="og:type" content="website" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/style.css" />
-  </head>
-
-  <body>
-    <nav class="nav">
-      <div class="nav-inner">
-        <a class="nav-brand" href="index.html" aria-label="Haruki Labs home">
-          <span class="nav-name">Haruki Labs</span>
-        </a>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="volti.html">Volti</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy policy: Haruki Labs</title>
+  <meta name="description" content="Privacy policy for Haruki Labs and its applications." />
+  <meta property="og:title" content="Privacy policy: Haruki Labs" />
+  <meta property="og:description" content="Privacy policy for Haruki Labs and its applications." />
+  <meta property="og:url" content="https://www.harukilabs.com/privacy.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://www.harukilabs.com/assets/img/share.png" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+  <header class="top wrap">
+    <a class="home" href="index.html"><picture><source srcset="assets/img/HarukiLockup-white.svg" media="(prefers-color-scheme: dark)" /><img src="assets/img/HarukiLockup-black.svg" width="184" height="30" alt="Haruki Labs, home" /></picture></a>
+    <nav aria-label="Main">
+        <a href="index.html#apps">Apps</a>
+        <a href="about.html">About</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="support.html">Support</a>
     </nav>
+  </header>
 
-    <main>
-      <div class="prose-wrap">
+  <main id="main">
+    <section class="plain wrap">
+      <div class="prose">
         <h1>Privacy Policy</h1>
-        <p class="prose-sub">Effective November 30, 2026</p>
+        <p class="note">Effective December 30, 2026</p>
 
         <p>
           Haruki Labs LLC ("Haruki Labs," "we," "us," or "our") respects your
@@ -49,13 +44,7 @@
 
         <h3>Website</h3>
         <p>
-          We use a privacy-focused analytics service to understand how the
-          Website is used. The service does not use cookies, does not collect
-          personal data, and does not track you across websites or devices. We
-          see only aggregate, anonymized statistics — page views, referrers,
-          country (derived from IP address but not stored), and broad device
-          type. IP addresses are processed in memory to generate an anonymous
-          session identifier and are then discarded.
+          We do not use an analytics service on the Website.
         </p>
         <p>
           The Website does not use cookies or local storage for tracking. We do
@@ -132,10 +121,6 @@
             <tr>
               <td>Apple (iCloud, CloudKit, App Store)</td>
               <td>App distribution, purchases, and optional iCloud sync</td>
-            </tr>
-            <tr>
-              <td>Plausible analytics (self-hosted)</td>
-              <td>Anonymous website analytics</td>
             </tr>
             <tr>
               <td>AWS</td>
@@ -231,22 +216,17 @@
           <a class="priv-email" href="#">[privacy email]</a>.
         </p>
       </div>
-    </main>
+    </section>
+  </main>
 
-    <footer class="footer">
-      <div class="footer-inner">
-        <a class="footer-brand" href="index.html">
-          <span>&copy; 2026 Haruki Labs LLC</span>
-        </a>
-        <ul class="footer-links">
-          <li><a href="volti.html">Volti</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="support.html">Support</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-    </footer>
+  <footer class="bottom">
+    <div class="inner wrap">
+      <picture><source srcset="assets/img/HarukiMark-white.svg" media="(prefers-color-scheme: dark)" /><img class="mark" src="assets/img/HarukiMark-black.svg" width="44" height="32" alt="" /></picture>
+      <p>&copy; 2026 Haruki Labs LLC, North Carolina, United States</p>
+      <div class="links"><a href="privacy.html" aria-current="page">Privacy</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="barline" aria-hidden="true"></div>
+  </footer>
   <script>
     (function () {
       var e = atob('cHJpdmFjeUBoYXJ1a2lsYWJzLmNvbQ=='); // privacy@harukilabs.com
@@ -256,5 +236,5 @@
       });
     })();
   </script>
-  </body>
+</body>
 </html>
