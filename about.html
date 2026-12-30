@@ -1,220 +1,72 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About — Haruki Labs</title>
-  <meta name="description"
-    content="Haruki Labs builds focused, native apps for musicians on Mac and iPad. Privacy-first, no accounts required, built on Apple platforms." />
-
-  <meta property="og:title" content="About — Haruki Labs" />
-  <meta property="og:description" content="Focused native apps for musicians. Privacy-first software built on Apple platforms." />
+  <title>About Haruki Labs</title>
+  <meta name="description" content="Haruki Labs is a software studio in North Carolina that makes apps to help people learn and practice music." />
+  <meta property="og:title" content="About Haruki Labs" />
+  <meta property="og:description" content="Haruki Labs is a software studio in North Carolina that makes apps to help people learn and practice music." />
   <meta property="og:url" content="https://www.harukilabs.com/about.html" />
   <meta property="og:type" content="website" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet" />
+  <meta property="og:image" content="https://www.harukilabs.com/assets/img/share.png" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
-
 <body>
-  <nav class="nav">
-    <div class="nav-inner">
-      <a class="nav-brand" href="index.html" aria-label="Haruki Labs home">
-        <span class="nav-name">Haruki Labs</span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="volti.html">Volti</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a class="skip" href="#main">Skip to the page</a>
+  <header class="top wrap">
+    <a class="home" href="index.html"><picture><source srcset="assets/img/HarukiLockup-white.svg" media="(prefers-color-scheme: dark)" /><img src="assets/img/HarukiLockup-black.svg" width="184" height="30" alt="Haruki Labs, home" /></picture></a>
+    <nav aria-label="Main">
+        <a href="index.html#apps">Apps</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="support.html">Support</a>
+    </nav>
+  </header>
 
-  <main>
-
-    <!-- Hero -->
-    <section class="section">
-      <div class="wrap">
-        <div class="about-lead">
-          <span class="eyebrow">The studio</span>
-          <h1 class="section-title">Focused software.<br />For musicians.</h1>
-
-          <p class="about-p">
-            Haruki Labs is a software studio incorporated in North
-            Carolina. We build native apps for Mac and iPad for people learning
-            and practicing music: reading it, playing it in time, and hearing
-            what they actually played.
-          </p>
-
-          <p class="about-p">
-            The studio exists because the best music teaching lives in books and
-            lessons that can't hear you, and most music apps are games or drills.
-            We think an app should do what a book can't: listen, and tell you what
-            to try next.
-          </p>
-
-          <p class="about-p">
-            Our apps are built with Swift and SwiftUI. They use Apple's
-            frameworks, Apple's sync infrastructure, and Apple's distribution
-            model. We don't operate our own servers, collect your data, or
-            require accounts. The apps work the way the platform works.
-          </p>
-
-          <div class="stat-row">
-            <div class="stat-item">
-              <div class="stat-num">Mac</div>
-              <div class="stat-label">and iPad — native on both</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-num">2026</div>
-              <div class="stat-label">founded, North Carolina</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-num">$0</div>
-              <div class="stat-label">to start — try it on your own instrument</div>
-            </div>
-          </div>
+  <main id="main">
+    <section class="plain wrap">
+      <div class="split">
+        <h1>About us</h1>
+        <div class="body">
+          <p>Haruki Labs is a software studio in North Carolina. We make apps that help people learn and practice music.</p>
+          <p>Most practice happens alone, and it is hard to judge your own playing while you are concentrating on the notes. Our first app, Volti Guitar, listens as you play and shows you which notes and rhythms need more work.</p>
         </div>
       </div>
     </section>
 
-    <hr class="rule" />
-
-    <!-- Philosophy -->
-    <section class="section alt">
-      <div class="wrap">
-        <span class="eyebrow">Philosophy</span>
-        <h2 class="section-title">Less, but better.</h2>
-        <div style="max-width:640px;">
-          <p style="font-size:18px;color:var(--muted);line-height:1.75;margin:0 0 20px;">
-            Every feature in a Haruki Labs app was a deliberate decision. Nothing
-            was added because it was easy to build, or because another app had it,
-            or because a user asked once. A feature earns its place by making the
-            app meaningfully better at its core purpose.
-          </p>
-          <p style="font-size:18px;color:var(--muted);line-height:1.75;margin:0 0 20px;">
-            Volti's staff is the clearest example of this. It would be easy to show
-            tablature, note names or colored notes while you play. Volti shows only
-            the music, because reading is the skill you came for. The fretboard and
-            what Volti heard appear afterwards, as feedback.
-          </p>
-          <p style="font-size:18px;color:var(--muted);line-height:1.75;margin:0 0 20px;">
-            This extends to privacy. Our apps don't have analytics dashboards,
-            because we don't run analytics. They don't show ads, because we don't
-            take ad money. They don't require accounts, because your data shouldn't
-            need to leave your device to be useful.
-          </p>
-          <p style="font-size:18px;color:var(--muted);line-height:1.75;margin:0;">
-            We earn revenue by selling the software, through the App Store. You pay
-            for the software. The software works for you. That's the deal.
-          </p>
-        </div>
+    <section class="paper">
+      <div class="wrap split">
+        <h2>How we design our apps</h2>
+        <dl class="facts">
+          <div><dt>Reading</dt><dd>Volti Guitar does not show tablature or note names while you play, because they give the answer away. After you play, the app can show you what it heard.</dd></div>
+          <div><dt>Privacy</dt><dd>You do not need an account to use our apps, and they do not collect information about you. Your practice history stays on your device and in your own iCloud account.</dd></div>
+          <div><dt>Income</dt><dd>We earn money by selling apps through the App Store. We do not show advertising or sell data.</dd></div>
+        </dl>
       </div>
     </section>
 
-    <hr class="rule" />
-
-    <!-- Catalog overview -->
-    <section class="section">
-      <div class="wrap">
-        <span class="eyebrow">What we're building</span>
-        <h2 class="section-title">The full catalog.</h2>
-        <p class="section-lead" style="margin-bottom:0;">
-          Each app does one musical job well, built to last on Apple platforms.
-        </p>
-
-        <div class="catalog-grid">
-          <a href="volti.html" class="catalog-card featured">
-            <span class="chip chip-gold">December 7, 2026</span>
-            <div class="catalog-name">Volti</div>
-            <p class="catalog-desc">
-              Read classical guitar music and play it in time. Unseen passages,
-              checked by ear as you play, in five stages to Grade 3.
-            </p>
-            <div class="catalog-meta">
-              Mac &amp; iPad &nbsp;·&nbsp; Free to start, one purchase unlocks the rest
-            </div>
-          </a>
-
-          <div class="catalog-card">
-            <span class="chip chip-muted">Planned</span>
-            <div class="catalog-name">Metronome</div>
-            <p class="catalog-desc">
-              Volti's metronome on its own, for any instrument, with quiet bars
-              that check whether you kept the time.
-            </p>
-            <div class="catalog-meta">Standalone metronome</div>
-          </div>
-
-          <div class="catalog-card">
-            <span class="chip chip-muted">Planned</span>
-            <div class="catalog-name">Rhythm Trainer</div>
-            <p class="catalog-desc">
-              Read rhythms and play them in time, tested after a count-in against
-              your own pulse.
-            </p>
-            <div class="catalog-meta">Rhythm reading</div>
-          </div>
-
-          <div class="catalog-card">
-            <span class="chip chip-muted">Planned</span>
-            <div class="catalog-name">Piano Reading</div>
-            <p class="catalog-desc">
-              Unseen music for your level on the grand staff, with your playing
-              checked as you go.
-            </p>
-            <div class="catalog-meta">Sight reading for piano</div>
-          </div>
-        </div>
+    <section class="wrap">
+      <div class="split">
+        <h2>Company details</h2>
+        <dl class="facts">
+          <div><dt>Company</dt><dd>Haruki Labs LLC is incorporated in North Carolina, United States. Our apps are published on the App Store under that name.</dd></div>
+          <div><dt>Contact</dt><dd>For press, business and general questions, please use the <a href="contact.html">contact page</a>.</dd></div>
+          <div><dt>Support</dt><dd>For help with Volti Guitar, please see the <a href="support.html">support page</a>.</dd></div>
+        </dl>
       </div>
     </section>
-
-    <hr class="rule" />
-
-    <!-- Location & legal -->
-    <section class="section alt">
-      <div class="wrap">
-        <div style="max-width:520px;">
-          <span class="eyebrow">The details</span>
-          <h2 class="section-title" style="font-size:clamp(26px,3.5vw,40px);">North Carolina, USA.</h2>
-          <p style="font-size:17px;color:var(--muted);line-height:1.7;margin:0 0 20px;">
-            Haruki Labs LLC is incorporated in the state of North Carolina, United States.
-            We publish apps under the developer name <strong style="color:var(--near-black);">Haruki Labs LLC</strong>
-            on the Mac App Store and App Store.
-          </p>
-          <p style="font-size:17px;color:var(--muted);line-height:1.7;margin:0 0 32px;">
-            For legal, press, or business enquiries, use the contact page. For support
-            with a specific app, see the support page.
-          </p>
-          <div class="btn-row">
-            <a href="contact.html" class="btn btn-dark">Get in touch</a>
-            <a href="support.html" class="btn btn-outline">Support</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <footer class="footer">
-    <div class="footer-inner">
-      <a class="footer-brand" href="index.html">
-        <span>&copy; 2026 Haruki Labs LLC</span>
-      </a>
-      <ul class="footer-links">
-        <li><a href="volti.html">Volti</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="privacy.html">Privacy</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+  <footer class="bottom">
+    <div class="inner wrap">
+      <picture><source srcset="assets/img/HarukiMark-white.svg" media="(prefers-color-scheme: dark)" /><img class="mark" src="assets/img/HarukiMark-black.svg" width="44" height="32" alt="" /></picture>
+      <p>&copy; 2026 Haruki Labs LLC, North Carolina, United States</p>
+      <div class="links"><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></div>
     </div>
+    <div class="barline" aria-hidden="true"></div>
   </footer>
 </body>
-
 </html>
