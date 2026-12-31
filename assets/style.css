@@ -158,9 +158,11 @@ section { padding-block: var(--space); }
 .body p + p { margin-top: 20px; }
 .body { font-size: 18px; max-width: 38em; }
 .address { font: 400 clamp(26px, 4.4vw, 52px)/1.2 var(--serif); letter-spacing: -.02em; overflow-wrap: anywhere; }
-.faq { margin-top: 56px; }
+.jump { margin-top: 24px; }
+.plain > h2 { margin-top: clamp(56px, 7vw, 96px); font-size: clamp(30px, 3.4vw, 44px); }
+.faq { margin-top: 32px; }
 .faq > div { display: flex; flex-wrap: wrap; gap: 12px 64px; padding-block: 28px; border-top: 1px solid var(--rule); }
-.faq h2 { flex: 1 1 260px; font: 600 22px/1.25 var(--serif); letter-spacing: -.01em; }
+.faq h3 { flex: 1 1 260px; font: 600 22px/1.25 var(--serif); letter-spacing: -.01em; }
 .faq p { flex: 2 1 320px; color: var(--secondary); max-width: 40em; }
 .faq a { color: var(--ink); }
 .prose { max-width: 760px; }
